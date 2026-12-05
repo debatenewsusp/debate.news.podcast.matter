@@ -1,0 +1,91 @@
+{
+ "next": 44,
+ "published": [
+  {
+   "n": 37,
+   "title": "Motherhood",
+   "subtopics": [],
+   "file": "037.mp3",
+   "narrator": "Sonia",
+   "accent": "England",
+   "voice": "en-GB-SoniaNeural",
+   "bytes": 998784,
+   "seconds": 166,
+   "pubDate": "Sat, 28 Nov 2026 17:12:21 +0000"
+  },
+  {
+   "n": 38,
+   "title": "Carceral Feminism",
+   "subtopics": [],
+   "file": "038.mp3",
+   "narrator": "Guy",
+   "accent": "the United States",
+   "voice": "en-US-GuyNeural",
+   "bytes": 846144,
+   "seconds": 141,
+   "pubDate": "Sun, 29 Nov 2026 17:09:23 +0000"
+  },
+  {
+   "n": 39,
+   "title": "State-Sponsored Homeownership",
+   "subtopics": [
+    "Homeownership Good"
+   ],
+   "file": "039.mp3",
+   "narrator": "Sonia",
+   "accent": "England",
+   "voice": "en-GB-SoniaNeural",
+   "bytes": 1363968,
+   "seconds": 227,
+   "pubDate": "Mon, 30 Nov 2026 21:42:59 +0000"
+  },
+  {
+   "n": 40,
+   "title": "High Impact Charities",
+   "subtopics": [],
+   "file": "040.mp3",
+   "narrator": "Emily",
+   "accent": "Ireland",
+   "voice": "en-IE-EmilyNeural",
+   "bytes": 1572624,
+   "seconds": 262,
+   "pubDate": "Wed, 02 Dec 2026 06:10:55 +0000"
+  },
+  {
+   "n": 41,
+   "title": "AI in Law Enforcement",
+   "subtopics": [],
+   "file": "041.mp3",
+   "narrator": "Prabhat",
+   "accent": "India",
+   "voice": "en-IN-PrabhatNeural",
+   "bytes": 1182096,
+   "seconds": 197,
+   "pubDate": "Thu, 03 Dec 2026 10:38:23 +0000"
+  },
+  {
+   "n": 42,
+   "title": "OnlyFans",
+   "subtopics": [],
+   "file": "042.mp3",
+   "narrator": "Leah",
+   "accent": "South Africa",
+   "voice": "en-ZA-LeahNeural",
+   "bytes": 1251792,
+   "seconds": 208,
+   "pubDate": "Fri, 04 Dec 2026 17:25:06 +0000"
+  },
+  {
+   "n": 43,
+   "title": "Agriculture",
+   "subtopics": [],
+   "file": "043.mp3",
+   "narrator": "Liam",
+   "accent": "Canada",
+   "voice": "en-CA-LiamNeural",
+   "bytes": 772704,
+   "seconds": 128,
+   "pubDate": "Sat, 05 Dec 2026 17:29:18 +0000"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Matter File Daily</title>
+    <link>https://debatenewsusp.github.io/debate.news.podcast.matter/</link>
+    <description>One topic a day from the WUDC matter file, read in a different English accent each episode.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 17:29:18 +0000</lastBuildDate>
+    <itunes:author>Matter File Daily</itunes:author>
+    <itunes:image href="https://debatenewsusp.github.io/debate.news.podcast.matter/cover.png"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>043. Agriculture</title>
+      <description>Narrated by Liam (Canada).</description>
+      <guid isPermaLink="false">matter-file-v2-043</guid>
+      <pubDate>Sat, 05 Dec 2026 17:29:18 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/043.mp3" length="772704" type="audio/mpeg"/>
+      <itunes:duration>128</itunes:duration>
+      <itunes:episode>43</itunes:episode>
+    </item>
+    <item>
+      <title>042. OnlyFans</title>
+      <description>Narrated by Leah (South Africa).</description>
+      <guid isPermaLink="false">matter-file-v2-042</guid>
+      <pubDate>Fri, 04 Dec 2026 17:25:06 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/042.mp3" length="1251792" type="audio/mpeg"/>
+      <itunes:duration>208</itunes:duration>
+      <itunes:episode>42</itunes:episode>
+    </item>
+    <item>
+      <title>041. AI in Law Enforcement</title>
+      <description>Narrated by Prabhat (India).</description>
+      <guid isPermaLink="false">matter-file-v2-041</guid>
+      <pubDate>Thu, 03 Dec 2026 10:38:23 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/041.mp3" length="1182096" type="audio/mpeg"/>
+      <itunes:duration>197</itunes:duration>
+      <itunes:episode>41</itunes:episode>
+    </item>
+    <item>
+      <title>040. High Impact Charities</title>
+      <description>Narrated by Emily (Ireland).</description>
+      <guid isPermaLink="false">matter-file-v2-040</guid>
+      <pubDate>Wed, 02 Dec 2026 06:10:55 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/040.mp3" length="1572624" type="audio/mpeg"/>
+      <itunes:duration>262</itunes:duration>
+      <itunes:episode>40</itunes:episode>
+    </item>
+    <item>
+      <title>039. State-Sponsored Homeownership</title>
+      <description>Narrated by Sonia (England). Subtopics: Homeownership Good.</description>
+      <guid isPermaLink="false">matter-file-v2-039</guid>
+      <pubDate>Mon, 30 Nov 2026 21:42:59 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/039.mp3" length="1363968" type="audio/mpeg"/>
+      <itunes:duration>227</itunes:duration>
+      <itunes:episode>39</itunes:episode>
+    </item>
+    <item>
+      <title>038. Carceral Feminism</title>
+      <description>Narrated by Guy (the United States).</description>
+      <guid isPermaLink="false">matter-file-v2-038</guid>
+      <pubDate>Sun, 29 Nov 2026 17:09:23 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/038.mp3" length="846144" type="audio/mpeg"/>
+      <itunes:duration>141</itunes:duration>
+      <itunes:episode>38</itunes:episode>
+    </item>
+    <item>
+      <title>037. Motherhood</title>
+      <description>Narrated by Sonia (England).</description>
+      <guid isPermaLink="false">matter-file-v2-037</guid>
+      <pubDate>Sat, 28 Nov 2026 17:12:21 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/037.mp3" length="998784" type="audio/mpeg"/>
+      <itunes:duration>166</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+    </item>
+  </channel>
+</rss>
