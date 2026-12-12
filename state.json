@@ -1,0 +1,89 @@
+{
+ "next": 50,
+ "published": [
+  {
+   "n": 43,
+   "title": "Agriculture",
+   "subtopics": [],
+   "file": "043.mp3",
+   "narrator": "Liam",
+   "accent": "Canada",
+   "voice": "en-CA-LiamNeural",
+   "bytes": 772704,
+   "seconds": 128,
+   "pubDate": "Sat, 05 Dec 2026 17:29:18 +0000"
+  },
+  {
+   "n": 44,
+   "title": "American Anti-Black Racism",
+   "subtopics": [],
+   "file": "044.mp3",
+   "narrator": "Molly",
+   "accent": "New Zealand",
+   "voice": "en-NZ-MollyNeural",
+   "bytes": 1454256,
+   "seconds": 242,
+   "pubDate": "Sun, 06 Dec 2026 17:27:36 +0000"
+  },
+  {
+   "n": 45,
+   "title": "Art Museums/Galleries",
+   "subtopics": [],
+   "file": "045.mp3",
+   "narrator": "Wayne",
+   "accent": "Singapore",
+   "voice": "en-SG-WayneNeural",
+   "bytes": 997920,
+   "seconds": 166,
+   "pubDate": "Mon, 07 Dec 2026 22:07:26 +0000"
+  },
+  {
+   "n": 46,
+   "title": "Monopolies",
+   "subtopics": [],
+   "file": "046.mp3",
+   "narrator": "Asilia",
+   "accent": "Kenya",
+   "voice": "en-KE-AsiliaNeural",
+   "bytes": 933552,
+   "seconds": 155,
+   "pubDate": "Tue, 08 Dec 2026 20:50:45 +0000"
+  },
+  {
+   "n": 47,
+   "title": "Moral Philosophy",
+   "subtopics": [],
+   "file": "047.mp3",
+   "narrator": "Abeo",
+   "accent": "Nigeria",
+   "voice": "en-NG-AbeoNeural",
+   "bytes": 833328,
+   "seconds": 138,
+   "pubDate": "Wed, 09 Dec 2026 23:41:51 +0000"
+  },
+  {
+   "n": 48,
+   "title": "Populist Politics",
+   "subtopics": [],
+   "file": "048.mp3",
+   "narrator": "Rosa",
+   "accent": "the Philippines",
+   "voice": "en-PH-RosaNeural",
+   "bytes": 1206576,
+   "seconds": 201,
+   "pubDate": "Fri, 11 Dec 2026 01:58:50 +0000"
+  },
+  {
+   "n": 49,
+   "title": "Higher Education",
+   "subtopics": [],
+   "file": "049.mp3",
+   "narrator": "Ryan",
+   "accent": "England",
+   "voice": "en-GB-RyanNeural",
+   "bytes": 996048,
+   "seconds": 166,
+   "pubDate": "Sat, 12 Dec 2026 01:52:44 +0000"
+  }
+ ]
+}

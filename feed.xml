@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Matter File Daily</title>
+    <link>https://debatenewsusp.github.io/debate.news.podcast.matter/</link>
+    <description>One topic a day from the WUDC matter file, read in a different English accent each episode.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 01:52:44 +0000</lastBuildDate>
+    <itunes:author>Matter File Daily</itunes:author>
+    <itunes:image href="https://debatenewsusp.github.io/debate.news.podcast.matter/cover.png"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>049. Higher Education</title>
+      <description>Narrated by Ryan (England).</description>
+      <guid isPermaLink="false">matter-file-v2-049</guid>
+      <pubDate>Sat, 12 Dec 2026 01:52:44 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/049.mp3" length="996048" type="audio/mpeg"/>
+      <itunes:duration>166</itunes:duration>
+      <itunes:episode>49</itunes:episode>
+    </item>
+    <item>
+      <title>048. Populist Politics</title>
+      <description>Narrated by Rosa (the Philippines).</description>
+      <guid isPermaLink="false">matter-file-v2-048</guid>
+      <pubDate>Fri, 11 Dec 2026 01:58:50 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/048.mp3" length="1206576" type="audio/mpeg"/>
+      <itunes:duration>201</itunes:duration>
+      <itunes:episode>48</itunes:episode>
+    </item>
+    <item>
+      <title>047. Moral Philosophy</title>
+      <description>Narrated by Abeo (Nigeria).</description>
+      <guid isPermaLink="false">matter-file-v2-047</guid>
+      <pubDate>Wed, 09 Dec 2026 23:41:51 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/047.mp3" length="833328" type="audio/mpeg"/>
+      <itunes:duration>138</itunes:duration>
+      <itunes:episode>47</itunes:episode>
+    </item>
+    <item>
+      <title>046. Monopolies</title>
+      <description>Narrated by Asilia (Kenya).</description>
+      <guid isPermaLink="false">matter-file-v2-046</guid>
+      <pubDate>Tue, 08 Dec 2026 20:50:45 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/046.mp3" length="933552" type="audio/mpeg"/>
+      <itunes:duration>155</itunes:duration>
+      <itunes:episode>46</itunes:episode>
+    </item>
+    <item>
+      <title>045. Art Museums/Galleries</title>
+      <description>Narrated by Wayne (Singapore).</description>
+      <guid isPermaLink="false">matter-file-v2-045</guid>
+      <pubDate>Mon, 07 Dec 2026 22:07:26 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/045.mp3" length="997920" type="audio/mpeg"/>
+      <itunes:duration>166</itunes:duration>
+      <itunes:episode>45</itunes:episode>
+    </item>
+    <item>
+      <title>044. American Anti-Black Racism</title>
+      <description>Narrated by Molly (New Zealand).</description>
+      <guid isPermaLink="false">matter-file-v2-044</guid>
+      <pubDate>Sun, 06 Dec 2026 17:27:36 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/044.mp3" length="1454256" type="audio/mpeg"/>
+      <itunes:duration>242</itunes:duration>
+      <itunes:episode>44</itunes:episode>
+    </item>
+    <item>
+      <title>043. Agriculture</title>
+      <description>Narrated by Liam (Canada).</description>
+      <guid isPermaLink="false">matter-file-v2-043</guid>
+      <pubDate>Sat, 05 Dec 2026 17:29:18 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/043.mp3" length="772704" type="audio/mpeg"/>
+      <itunes:duration>128</itunes:duration>
+      <itunes:episode>43</itunes:episode>
+    </item>
+  </channel>
+</rss>
