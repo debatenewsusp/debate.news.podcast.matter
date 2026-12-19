@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Matter File Daily</title>
+    <link>https://debatenewsusp.github.io/debate.news.podcast.matter/</link>
+    <description>One topic a day from the WUDC matter file, read in a different English accent each episode.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 19 Dec 2026 14:37:12 +0000</lastBuildDate>
+    <itunes:author>Matter File Daily</itunes:author>
+    <itunes:image href="https://debatenewsusp.github.io/debate.news.podcast.matter/cover.png"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>057. Space Exploration</title>
+      <description>Narrated by Luna (Singapore).</description>
+      <guid isPermaLink="false">matter-file-v2-057</guid>
+      <pubDate>Sat, 19 Dec 2026 14:37:12 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/057.mp3" length="1026000" type="audio/mpeg"/>
+      <itunes:duration>171</itunes:duration>
+      <itunes:episode>57</itunes:episode>
+    </item>
+    <item>
+      <title>056. IMF</title>
+      <description>Narrated by Mitchell (New Zealand).</description>
+      <guid isPermaLink="false">matter-file-v2-056</guid>
+      <pubDate>Fri, 18 Dec 2026 15:18:45 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/056.mp3" length="1359360" type="audio/mpeg"/>
+      <itunes:duration>226</itunes:duration>
+      <itunes:episode>56</itunes:episode>
+    </item>
+    <item>
+      <title>055. Religious Meaning</title>
+      <description>Narrated by Clara (Canada).</description>
+      <guid isPermaLink="false">matter-file-v2-055</guid>
+      <pubDate>Thu, 17 Dec 2026 15:21:35 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/055.mp3" length="785808" type="audio/mpeg"/>
+      <itunes:duration>130</itunes:duration>
+      <itunes:episode>55</itunes:episode>
+    </item>
+    <item>
+      <title>054. US Swing Votes 2024</title>
+      <description>Narrated by Luke (South Africa).</description>
+      <guid isPermaLink="false">matter-file-v2-054</guid>
+      <pubDate>Wed, 16 Dec 2026 19:07:51 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/054.mp3" length="1211040" type="audio/mpeg"/>
+      <itunes:duration>201</itunes:duration>
+      <itunes:episode>54</itunes:episode>
+    </item>
+    <item>
+      <title>053. Life of Prophet Muhammad</title>
+      <description>Narrated by Neerja (India).</description>
+      <guid isPermaLink="false">matter-file-v2-053</guid>
+      <pubDate>Wed, 16 Dec 2026 03:55:54 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/053.mp3" length="967248" type="audio/mpeg"/>
+      <itunes:duration>161</itunes:duration>
+      <itunes:episode>53</itunes:episode>
+    </item>
+    <item>
+      <title>052. Life of Jesus</title>
+      <description>Narrated by Connor (Ireland).</description>
+      <guid isPermaLink="false">matter-file-v2-052</guid>
+      <pubDate>Tue, 15 Dec 2026 05:38:42 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/052.mp3" length="1112400" type="audio/mpeg"/>
+      <itunes:duration>185</itunes:duration>
+      <itunes:episode>52</itunes:episode>
+    </item>
+    <item>
+      <title>051. Relationships Imbalances</title>
+      <description>Narrated by Natasha (Australia).</description>
+      <guid isPermaLink="false">matter-file-v2-051</guid>
+      <pubDate>Mon, 14 Dec 2026 00:07:05 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/051.mp3" length="1068912" type="audio/mpeg"/>
+      <itunes:duration>178</itunes:duration>
+      <itunes:episode>51</itunes:episode>
+    </item>
+  </channel>
+</rss>
