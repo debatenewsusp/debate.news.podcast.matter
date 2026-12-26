@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Matter File Daily</title>
+    <link>https://debatenewsusp.github.io/debate.news.podcast.matter/</link>
+    <description>One topic a day from the WUDC matter file, read in a different English accent each episode.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 26 Dec 2026 15:18:07 +0000</lastBuildDate>
+    <itunes:author>Matter File Daily</itunes:author>
+    <itunes:image href="https://debatenewsusp.github.io/debate.news.podcast.matter/cover.png"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>064. Sexual Violence</title>
+      <description>Narrated by Emily (Ireland).</description>
+      <guid isPermaLink="false">matter-file-v2-064</guid>
+      <pubDate>Sat, 26 Dec 2026 15:18:07 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/064.mp3" length="1152000" type="audio/mpeg"/>
+      <itunes:duration>192</itunes:duration>
+      <itunes:episode>64</itunes:episode>
+    </item>
+    <item>
+      <title>063. Emotional Psychology</title>
+      <description>Narrated by Sonia (England).</description>
+      <guid isPermaLink="false">matter-file-v2-063</guid>
+      <pubDate>Fri, 25 Dec 2026 15:58:05 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/063.mp3" length="1097136" type="audio/mpeg"/>
+      <itunes:duration>182</itunes:duration>
+      <itunes:episode>63</itunes:episode>
+    </item>
+    <item>
+      <title>062. Pharmaceuticals</title>
+      <description>Narrated by Guy (the United States).</description>
+      <guid isPermaLink="false">matter-file-v2-062</guid>
+      <pubDate>Thu, 24 Dec 2026 15:55:05 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/062.mp3" length="1074528" type="audio/mpeg"/>
+      <itunes:duration>179</itunes:duration>
+      <itunes:episode>62</itunes:episode>
+    </item>
+    <item>
+      <title>061. Children’s Media</title>
+      <description>Narrated by Sonia (England).</description>
+      <guid isPermaLink="false">matter-file-v2-061</guid>
+      <pubDate>Wed, 23 Dec 2026 15:59:35 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/061.mp3" length="1108656" type="audio/mpeg"/>
+      <itunes:duration>184</itunes:duration>
+      <itunes:episode>61</itunes:episode>
+    </item>
+    <item>
+      <title>060. Strategic Decoupling</title>
+      <description>Narrated by James (the Philippines).</description>
+      <guid isPermaLink="false">matter-file-v2-060</guid>
+      <pubDate>Tue, 22 Dec 2026 16:08:45 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/060.mp3" length="1241856" type="audio/mpeg"/>
+      <itunes:duration>206</itunes:duration>
+      <itunes:episode>60</itunes:episode>
+    </item>
+    <item>
+      <title>059. Developing World Queer Activism</title>
+      <description>Narrated by Ezinne (Nigeria).</description>
+      <guid isPermaLink="false">matter-file-v2-059</guid>
+      <pubDate>Mon, 21 Dec 2026 18:11:41 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/059.mp3" length="899568" type="audio/mpeg"/>
+      <itunes:duration>149</itunes:duration>
+      <itunes:episode>59</itunes:episode>
+    </item>
+    <item>
+      <title>058. Judicial System</title>
+      <description>Narrated by Chilemba (Kenya). Subtopics: Judicial Elections, Plea Bargaining.</description>
+      <guid isPermaLink="false">matter-file-v2-058</guid>
+      <pubDate>Sun, 20 Dec 2026 14:48:29 +0000</pubDate>
+      <enclosure url="https://debatenewsusp.github.io/debate.news.podcast.matter/audio/058.mp3" length="1347696" type="audio/mpeg"/>
+      <itunes:duration>224</itunes:duration>
+      <itunes:episode>58</itunes:episode>
+    </item>
+  </channel>
+</rss>
